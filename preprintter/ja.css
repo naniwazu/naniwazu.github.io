@@ -1,0 +1,8 @@
+@font-face{font-family:"Zen Old Mincho";src:url("fonts/Zen-Old-Mincho-700-ja-headings.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","游ゴシック Medium",YuGothic,Meiryo,sans-serif;line-height:1.8}
+.hero h1,.feature-copy h2,.plan-card h3{font-family:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:700;letter-spacing:.02em}
+.hero h1{font-size:clamp(40px,5.6vw,68px);line-height:1.3}
+.feature-copy h2{font-size:clamp(28px,3.4vw,42px);line-height:1.45}
+.feature-copy h2 span{text-wrap:balance}
+.arxiv-note .ja{display:block;margin-top:6px}
+@media(max-width:720px){.hero h1{font-size:clamp(36px,10vw,52px)}.feature-copy h2{font-size:clamp(26px,7.2vw,40px)}}
